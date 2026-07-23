@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="globusGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00A75A"/>
+      <stop offset="100%" stop-color="#009C44"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="url(#globusGrad)"/>
+  <path d="M34 28c-7 0-12 6-12 13v38c0 7 5 13 12 13h26V65L44 52h24c9 0 16 7 16 16v4l22 22V41c0-7-5-13-12-13H34Z" fill="#fff"/>
+  <path d="M78 30h12v60H78V30Zm-28 0h12v60H50V30Z" fill="#fff" opacity="0.8"/>
+</svg>
